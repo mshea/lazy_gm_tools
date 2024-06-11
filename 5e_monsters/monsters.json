@@ -109942,5 +109942,2504 @@
     "document__title": "Tome of Beasts 2",
     "document__url": "https://koboldpress.com/kpstore/product/tome-of-beasts-2-for-5th-edition",
     "slug": "zouyu"
+  },
+  {
+    "name": "Adult White Dragon",
+    "challenge_rating": "13",
+    "type": "Dragon",
+    "slug": "adult_white_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hawk, Blood",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "hawk_blood_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Tarrasque",
+    "challenge_rating": "30",
+    "type": "Monstrosity",
+    "slug": "tarrasque_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Knight",
+    "challenge_rating": "3",
+    "type": "Humanoid",
+    "slug": "knight_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Solar",
+    "challenge_rating": "21",
+    "type": "Celestial",
+    "slug": "solar_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Vrock",
+    "challenge_rating": "6",
+    "type": "Fiend",
+    "slug": "vrock_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Weasel, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "weasel_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Living Colossus",
+    "challenge_rating": "15",
+    "type": "Construct",
+    "slug": "living_colossus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Sea Hag",
+    "challenge_rating": "2",
+    "type": "Fey",
+    "slug": "sea_hag_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Werebear",
+    "challenge_rating": "5",
+    "type": "Humanoid",
+    "slug": "werebear_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Kobold Swiftblade",
+    "challenge_rating": "3",
+    "type": "Humanoid",
+    "slug": "kobold_swiftblade_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Raven, Swarm of Ravens",
+    "challenge_rating": 0.25,
+    "type": "Swarm",
+    "slug": "raven_swarm_of_ravens_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Quipper, Swarm of Quippers",
+    "challenge_rating": "1",
+    "type": "Swarm",
+    "slug": "quipper_swarm_of_quippers_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Invisible Stalker",
+    "challenge_rating": "6",
+    "type": "Elemental",
+    "slug": "invisible_stalker_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ochre Jelly",
+    "challenge_rating": "2",
+    "type": "Ooze",
+    "slug": "ochre_jelly_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Horse, War",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "horse_war_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mule",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "mule_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Druid",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "druid_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Red Dragon",
+    "challenge_rating": "10",
+    "type": "Dragon",
+    "slug": "young_red_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Guard",
+    "challenge_rating": 0.125,
+    "type": "Humanoid",
+    "slug": "guard_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Gold Dragon",
+    "challenge_rating": "10",
+    "type": "Dragon",
+    "slug": "young_gold_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Flying Sword",
+    "challenge_rating": 0.25,
+    "type": "Construct",
+    "slug": "flying_sword_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Drider",
+    "challenge_rating": "6",
+    "type": "Monstrosity",
+    "slug": "drider_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Black Pudding",
+    "challenge_rating": "4",
+    "type": "Ooze",
+    "slug": "black_pudding_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Green Dragon Wyrmling",
+    "challenge_rating": "2",
+    "type": "Dragon",
+    "slug": "green_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Gold Dragon",
+    "challenge_rating": "21",
+    "type": "Dragon",
+    "slug": "ancient_gold_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Vampire Spawn",
+    "challenge_rating": "5",
+    "type": "Undead",
+    "slug": "vampire_spawn_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Basilisk",
+    "challenge_rating": "3",
+    "type": "Monstrosity",
+    "slug": "basilisk_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Owl, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "owl_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mastiff",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "mastiff_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Brass Dragon",
+    "challenge_rating": "6",
+    "type": "Dragon",
+    "slug": "young_brass_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Awakened Shrub",
+    "challenge_rating": "0",
+    "type": "Plant",
+    "slug": "awakened_shrub_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Roper",
+    "challenge_rating": "5",
+    "type": "Monstrosity",
+    "slug": "roper_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mechanist",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "mechanist_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bugbear Champion",
+    "challenge_rating": "4",
+    "type": "Humanoid",
+    "slug": "bugbear_champion_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Chimera",
+    "challenge_rating": "6",
+    "type": "Monstrosity",
+    "slug": "chimera_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gold Dragon Wyrmling",
+    "challenge_rating": "3",
+    "type": "Dragon",
+    "slug": "gold_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Grimlock",
+    "challenge_rating": 0.25,
+    "type": "Humanoid",
+    "slug": "grimlock_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Crocodile, Giant",
+    "challenge_rating": "5",
+    "type": "Beast",
+    "slug": "crocodile_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Quipper",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "quipper_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lizard, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "lizard_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Troll",
+    "challenge_rating": "5",
+    "type": "Giant",
+    "slug": "troll_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Satarre",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "satarre_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lizardfolk Ruler",
+    "challenge_rating": "4",
+    "type": "Humanoid",
+    "slug": "lizardfolk_ruler_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Snake, Flying",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "snake_flying_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Sprite",
+    "challenge_rating": 0.25,
+    "type": "Fey",
+    "slug": "sprite_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hyena",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "hyena_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Satyr",
+    "challenge_rating": 0.5,
+    "type": "Fey",
+    "slug": "satyr_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Efreeti",
+    "challenge_rating": "11",
+    "type": "Elemental",
+    "slug": "efreeti_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Black Dragon",
+    "challenge_rating": "14",
+    "type": "Dragon",
+    "slug": "adult_black_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Owlbear",
+    "challenge_rating": "3",
+    "type": "Monstrosity",
+    "slug": "owlbear_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Vulture, Giant",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "vulture_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bear, Black",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "bear_black_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Badger",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "badger_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ape, Giant",
+    "challenge_rating": "7",
+    "type": "Beast",
+    "slug": "ape_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Tyrannosaurus Rex",
+    "challenge_rating": "8",
+    "type": "Beast",
+    "slug": "tyrannosaurus_rex_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mimic",
+    "challenge_rating": "2",
+    "type": "Monstrosity",
+    "slug": "mimic_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Frog",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "frog_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Cockatrice",
+    "challenge_rating": 0.5,
+    "type": "Monstrosity",
+    "slug": "cockatrice_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Berserker",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "berserker_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ettercap",
+    "challenge_rating": "2",
+    "type": "Monstrosity",
+    "slug": "ettercap_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Purple Worm",
+    "challenge_rating": "15",
+    "type": "Monstrosity",
+    "slug": "purple_worm_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Fire Giant",
+    "challenge_rating": "9",
+    "type": "Giant",
+    "slug": "fire_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wight",
+    "challenge_rating": "3",
+    "type": "Undead",
+    "slug": "wight_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bandit",
+    "challenge_rating": 0.125,
+    "type": "Humanoid",
+    "slug": "bandit_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Eagle",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "eagle_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Specter",
+    "challenge_rating": "1",
+    "type": "Undead",
+    "slug": "specter_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Silver Dragon Wyrmling",
+    "challenge_rating": "2",
+    "type": "Dragon",
+    "slug": "silver_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Cult Fanatic",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "cult_fanatic_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Animated Armor",
+    "challenge_rating": "1",
+    "type": "Construct",
+    "slug": "animated_armor_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Red Dragon Wyrmling",
+    "challenge_rating": "3",
+    "type": "Dragon",
+    "slug": "red_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Oni",
+    "challenge_rating": "7",
+    "type": "Giant",
+    "slug": "oni_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Eagle, Giant",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "eagle_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Insect, Giant Wasp",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "insect_giant_wasp_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ankheg",
+    "challenge_rating": "2",
+    "type": "Monstrosity",
+    "slug": "ankheg_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Kobold",
+    "challenge_rating": 0.125,
+    "type": "Humanoid",
+    "slug": "kobold_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bear, Polar",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "bear_polar_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Brass Dragon",
+    "challenge_rating": "17",
+    "type": "Dragon",
+    "slug": "ancient_brass_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Spirit Naga",
+    "challenge_rating": "8",
+    "type": "Monstrosity",
+    "slug": "spirit_naga_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gynosphinx",
+    "challenge_rating": "11",
+    "type": "Monstrosity",
+    "slug": "gynosphinx_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Silver Dragon",
+    "challenge_rating": "20",
+    "type": "Dragon",
+    "slug": "ancient_silver_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Spider",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "spider_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Green Dragon",
+    "challenge_rating": "15",
+    "type": "Dragon",
+    "slug": "adult_green_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hill Giant",
+    "challenge_rating": "5",
+    "type": "Giant",
+    "slug": "hill_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hezrou",
+    "challenge_rating": "8",
+    "type": "Fiend",
+    "slug": "hezrou_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Imp",
+    "challenge_rating": "1",
+    "type": "Fiend",
+    "slug": "imp_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Vulture",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "vulture_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Frog, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "frog_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mycolid Commoner",
+    "challenge_rating": 0.5,
+    "type": "Plant",
+    "slug": "mycolid_commoner_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Pit Fiend",
+    "challenge_rating": "20",
+    "type": "Fiend",
+    "slug": "pit_fiend_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Shrieker",
+    "challenge_rating": "0",
+    "type": "Plant",
+    "slug": "shrieker_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wereboar",
+    "challenge_rating": "4",
+    "type": "Humanoid",
+    "slug": "wereboar_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Veteran",
+    "challenge_rating": "3",
+    "type": "Humanoid",
+    "slug": "veteran_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Insect, Giant Fire Beetle",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "insect_giant_fire_beetle_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Storm Giant",
+    "challenge_rating": "13",
+    "type": "Giant",
+    "slug": "storm_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Phase Spider",
+    "challenge_rating": "3",
+    "type": "Monstrosity",
+    "slug": "phase_spider_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Camel",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "camel_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Baboon",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "baboon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Couatl",
+    "challenge_rating": "4",
+    "type": "Celestial",
+    "slug": "couatl_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Planetar",
+    "challenge_rating": "16",
+    "type": "Celestial",
+    "slug": "planetar_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Weretiger",
+    "challenge_rating": "4",
+    "type": "Humanoid",
+    "slug": "weretiger_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ghoul",
+    "challenge_rating": "1",
+    "type": "Undead",
+    "slug": "ghoul_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Copper Dragon",
+    "challenge_rating": "7",
+    "type": "Dragon",
+    "slug": "young_copper_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Iron Golem",
+    "challenge_rating": "16",
+    "type": "Construct",
+    "slug": "iron_golem_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hobgoblin Commander",
+    "challenge_rating": "3",
+    "type": "Humanoid",
+    "slug": "hobgoblin_commander_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Violet Fungus",
+    "challenge_rating": 0.25,
+    "type": "Plant",
+    "slug": "violet_fungus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Virtuoso Lich",
+    "challenge_rating": "12",
+    "type": "Undead",
+    "slug": "virtuoso_lich_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Goblin",
+    "challenge_rating": 0.25,
+    "type": "Humanoid",
+    "slug": "goblin_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Stone Giant",
+    "challenge_rating": "7",
+    "type": "Giant",
+    "slug": "stone_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wolf",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "wolf_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lemure",
+    "challenge_rating": 0.25,
+    "type": "Fiend",
+    "slug": "lemure_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Night Hag",
+    "challenge_rating": "5",
+    "type": "Fiend",
+    "slug": "night_hag_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Gold Dragon",
+    "challenge_rating": "17",
+    "type": "Dragon",
+    "slug": "adult_gold_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Shambling Mound",
+    "challenge_rating": "5",
+    "type": "Plant",
+    "slug": "shambling_mound_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Bronze Dragon",
+    "challenge_rating": "8",
+    "type": "Dragon",
+    "slug": "young_bronze_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Blink Dog",
+    "challenge_rating": 0.25,
+    "type": "Fey",
+    "slug": "blink_dog_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Acolyte",
+    "challenge_rating": 0.25,
+    "type": "Humanoid",
+    "slug": "acolyte_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Axe Beak",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "axe_beak_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Elephant",
+    "challenge_rating": "4",
+    "type": "Beast",
+    "slug": "elephant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Fire Elemental",
+    "challenge_rating": "5",
+    "type": "Elemental",
+    "slug": "fire_elemental_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Triceratops",
+    "challenge_rating": "5",
+    "type": "Beast",
+    "slug": "triceratops_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ambush Hag",
+    "challenge_rating": "9",
+    "type": "Fey",
+    "slug": "ambush_hag_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Salamander",
+    "challenge_rating": "5",
+    "type": "Elemental",
+    "slug": "salamander_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wyvern",
+    "challenge_rating": "6",
+    "type": "Dragon",
+    "slug": "wyvern_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Archmage",
+    "challenge_rating": "12",
+    "type": "Humanoid",
+    "slug": "archmage_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Harpy",
+    "challenge_rating": "1",
+    "type": "Monstrosity",
+    "slug": "harpy_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Insect, Giant Scorpion",
+    "challenge_rating": "3",
+    "type": "Beast",
+    "slug": "insect_giant_scorpion_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Rat, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "rat_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Aboleth",
+    "challenge_rating": "10",
+    "type": "Aberration",
+    "slug": "aboleth_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mammoth",
+    "challenge_rating": "6",
+    "type": "Beast",
+    "slug": "mammoth_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Djinni",
+    "challenge_rating": "11",
+    "type": "Elemental",
+    "slug": "djinni_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Velociraptor",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "velociraptor_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Zombie",
+    "challenge_rating": 0.25,
+    "type": "Undead",
+    "slug": "zombie_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bone Devil",
+    "challenge_rating": "9",
+    "type": "Fiend",
+    "slug": "bone_devil_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Goat",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "goat_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Vampire",
+    "challenge_rating": "13",
+    "type": "Undead",
+    "slug": "vampire_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Copper Dragon",
+    "challenge_rating": "14",
+    "type": "Dragon",
+    "slug": "adult_copper_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Clay Golem",
+    "challenge_rating": "9",
+    "type": "Construct",
+    "slug": "clay_golem_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mordovermis",
+    "challenge_rating": "3",
+    "type": "Aberration",
+    "slug": "mordovermis_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Cultist",
+    "challenge_rating": 0.125,
+    "type": "Humanoid",
+    "slug": "cultist_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Vampire Thrall",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "vampire_thrall_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lantern Hagfish",
+    "challenge_rating": 0.125,
+    "type": "Aberration",
+    "slug": "lantern_hagfish_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Succubus",
+    "challenge_rating": "4",
+    "type": "Fiend",
+    "slug": "succubus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Frost Giant",
+    "challenge_rating": "8",
+    "type": "Giant",
+    "slug": "frost_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Archdruid",
+    "challenge_rating": "12",
+    "type": "Humanoid",
+    "slug": "archdruid_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Behir",
+    "challenge_rating": "11",
+    "type": "Monstrosity",
+    "slug": "behir_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Magmin",
+    "challenge_rating": 0.5,
+    "type": "Elemental",
+    "slug": "magmin_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Rat",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "rat_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bearded Devil",
+    "challenge_rating": "3",
+    "type": "Fiend",
+    "slug": "bearded_devil_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Horse, Draft",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "horse_draft_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Spider, Giant",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "spider_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mire Fiend",
+    "challenge_rating": "5",
+    "type": "Fiend",
+    "slug": "mire_fiend_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lizardfolk",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "lizardfolk_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Magma Mephit",
+    "challenge_rating": 0.5,
+    "type": "Elemental",
+    "slug": "magma_mephit_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Insatiable Brood",
+    "challenge_rating": "3",
+    "type": "Swarm",
+    "slug": "insatiable_brood_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Dragon Turtle",
+    "challenge_rating": "17",
+    "type": "Dragon",
+    "slug": "dragon_turtle_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Shadow",
+    "challenge_rating": 0.5,
+    "type": "Undead",
+    "slug": "shadow_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hippogriff",
+    "challenge_rating": "1",
+    "type": "Monstrosity",
+    "slug": "hippogriff_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bard",
+    "challenge_rating": "5",
+    "type": "Humanoid",
+    "slug": "bard_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Rust Monster",
+    "challenge_rating": 0.5,
+    "type": "Monstrosity",
+    "slug": "rust_monster_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Bronze Dragon",
+    "challenge_rating": "15",
+    "type": "Dragon",
+    "slug": "adult_bronze_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ghost",
+    "challenge_rating": "4",
+    "type": "Undead",
+    "slug": "ghost_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Horse, Riding",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "horse_riding_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Erinyes",
+    "challenge_rating": "12",
+    "type": "Fiend",
+    "slug": "erinyes_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Marilith",
+    "challenge_rating": "16",
+    "type": "Fiend",
+    "slug": "marilith_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Snake, Swarm of Poisonous Snakes",
+    "challenge_rating": "2",
+    "type": "Swarm",
+    "slug": "snake_swarm_of_poisonous_snakes_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Crab, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "crab_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Seahorse, Giant",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "seahorse_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Awakened Tree",
+    "challenge_rating": "2",
+    "type": "Plant",
+    "slug": "awakened_tree_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lion",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "lion_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Plesiosaurus",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "plesiosaurus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gargoyle",
+    "challenge_rating": "2",
+    "type": "Elemental",
+    "slug": "gargoyle_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hivebound",
+    "challenge_rating": "5",
+    "type": "Monstrosity",
+    "slug": "hivebound_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Green Dragon",
+    "challenge_rating": "19",
+    "type": "Dragon",
+    "slug": "ancient_green_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Minotaur",
+    "challenge_rating": "3",
+    "type": "Monstrosity",
+    "slug": "minotaur_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Death Dog",
+    "challenge_rating": "1",
+    "type": "Monstrosity",
+    "slug": "death_dog_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Minotaur Skeleton",
+    "challenge_rating": "2",
+    "type": "Undead",
+    "slug": "minotaur_skeleton_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Nightmare",
+    "challenge_rating": "3",
+    "type": "Fiend",
+    "slug": "nightmare_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gorgon",
+    "challenge_rating": "5",
+    "type": "Monstrosity",
+    "slug": "gorgon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Husk Demon",
+    "challenge_rating": "4",
+    "type": "Fiend",
+    "slug": "husk_demon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Homunculus",
+    "challenge_rating": "1",
+    "type": "Construct",
+    "slug": "homunculus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Spider, Giant Wolf",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "spider_giant_wolf_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Kobold Witch",
+    "challenge_rating": "5",
+    "type": "Humanoid",
+    "slug": "kobold_witch_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Androsphinx",
+    "challenge_rating": "17",
+    "type": "Monstrosity",
+    "slug": "androsphinx_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Insect, Giant Centipede",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "insect_giant_centipede_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mycolid Spore Lord",
+    "challenge_rating": "3",
+    "type": "Plant",
+    "slug": "mycolid_spore_lord_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Snake, Giant Constrictor",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "snake_giant_constrictor_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Robot Drone",
+    "challenge_rating": 0.5,
+    "type": "Construct",
+    "slug": "robot_drone_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Crab",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "crab_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Orca",
+    "challenge_rating": "3",
+    "type": "Beast",
+    "slug": "orca_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Air Elemental",
+    "challenge_rating": "5",
+    "type": "Elemental",
+    "slug": "air_elemental_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Goat, Giant",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "goat_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Master Alchemist",
+    "challenge_rating": "7",
+    "type": "Humanoid",
+    "slug": "master_alchemist_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Goblin Captain",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "goblin_captain_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Insect, Scorpion",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "insect_scorpion_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bat, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "bat_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Black Dragon Wyrmling",
+    "challenge_rating": "2",
+    "type": "Dragon",
+    "slug": "black_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Commoner",
+    "challenge_rating": "0",
+    "type": "Humanoid",
+    "slug": "commoner_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Kraken",
+    "challenge_rating": "23",
+    "type": "Monstrosity",
+    "slug": "kraken_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Octopus",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "octopus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "War Horse Skeleton",
+    "challenge_rating": 0.5,
+    "type": "Undead",
+    "slug": "war_horse_skeleton_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Guardian Naga",
+    "challenge_rating": "10",
+    "type": "Monstrosity",
+    "slug": "guardian_naga_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Snake, Giant Poisonous",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "snake_giant_poisonous_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Silver Dragon",
+    "challenge_rating": "16",
+    "type": "Dragon",
+    "slug": "adult_silver_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Insect, Swarm of Insects",
+    "challenge_rating": 0.5,
+    "type": "Swarm",
+    "slug": "insect_swarm_of_insects_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Deer",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "deer_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gnoll",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "gnoll_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ice Devil",
+    "challenge_rating": "14",
+    "type": "Fiend",
+    "slug": "ice_devil_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Feral Hunter",
+    "challenge_rating": "3",
+    "type": "Fey",
+    "slug": "feral_hunter_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Chain Devil",
+    "challenge_rating": "8",
+    "type": "Fiend",
+    "slug": "chain_devil_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Jackal",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "jackal_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Pseudodragon",
+    "challenge_rating": 0.25,
+    "type": "Dragon",
+    "slug": "pseudodragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Rug of Smothering",
+    "challenge_rating": "2",
+    "type": "Construct",
+    "slug": "rug_of_smothering_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Blue Dragon Wyrmling",
+    "challenge_rating": "3",
+    "type": "Dragon",
+    "slug": "blue_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lizardfolk Shaman",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "lizardfolk_shaman_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Shark, Hunter",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "shark_hunter_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Orc Warlord",
+    "challenge_rating": "4",
+    "type": "Humanoid",
+    "slug": "orc_warlord_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mummy Lord",
+    "challenge_rating": "15",
+    "type": "Undead",
+    "slug": "mummy_lord_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lamia",
+    "challenge_rating": "4",
+    "type": "Monstrosity",
+    "slug": "lamia_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Bronze Dragon",
+    "challenge_rating": "19",
+    "type": "Dragon",
+    "slug": "ancient_bronze_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Green Dragon",
+    "challenge_rating": "8",
+    "type": "Dragon",
+    "slug": "young_green_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ape",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "ape_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ghast",
+    "challenge_rating": "2",
+    "type": "Undead",
+    "slug": "ghast_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Tiger",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "tiger_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hobgoblin",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "hobgoblin_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Orc",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "orc_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Glabrezu",
+    "challenge_rating": "9",
+    "type": "Fiend",
+    "slug": "glabrezu_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Stirge",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "stirge_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Worg",
+    "challenge_rating": 0.5,
+    "type": "Monstrosity",
+    "slug": "worg_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Shark, Giant",
+    "challenge_rating": "5",
+    "type": "Beast",
+    "slug": "shark_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bloatblossom",
+    "challenge_rating": "2",
+    "type": "Plant",
+    "slug": "bloatblossom_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Grick",
+    "challenge_rating": "2",
+    "type": "Monstrosity",
+    "slug": "grick_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bear, Brown",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "bear_brown_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Drow",
+    "challenge_rating": 0.25,
+    "type": "Humanoid",
+    "slug": "drow_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Copper Dragon",
+    "challenge_rating": "18",
+    "type": "Dragon",
+    "slug": "ancient_copper_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hyena, Giant",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "hyena_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Snake, Poisonous",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "snake_poisonous_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Crimson Jelly",
+    "challenge_rating": 0.5,
+    "type": "Ooze",
+    "slug": "crimson_jelly_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wraith",
+    "challenge_rating": "5",
+    "type": "Undead",
+    "slug": "wraith_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Merrow",
+    "challenge_rating": "2",
+    "type": "Monstrosity",
+    "slug": "merrow_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Thug",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "thug_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bulette",
+    "challenge_rating": "5",
+    "type": "Monstrosity",
+    "slug": "bulette_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gelatinous Cube",
+    "challenge_rating": "2",
+    "type": "Ooze",
+    "slug": "gelatinous_cube_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lizard",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "lizard_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Seahorse",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "seahorse_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Scorch Drake",
+    "challenge_rating": "6",
+    "type": "Dragon",
+    "slug": "scorch_drake_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "White Dragon Wyrmling",
+    "challenge_rating": "2",
+    "type": "Dragon",
+    "slug": "white_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ogre",
+    "challenge_rating": "2",
+    "type": "Giant",
+    "slug": "ogre_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wyrdling",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "wyrdling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Raven",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "raven_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Lich",
+    "challenge_rating": "21",
+    "type": "Undead",
+    "slug": "lich_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hinn",
+    "challenge_rating": "11",
+    "type": "Elemental",
+    "slug": "hinn_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Xorn",
+    "challenge_rating": "5",
+    "type": "Elemental",
+    "slug": "xorn_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Noble",
+    "challenge_rating": 0.125,
+    "type": "Humanoid",
+    "slug": "noble_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Elk",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "elk_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Shield Guardian",
+    "challenge_rating": "7",
+    "type": "Construct",
+    "slug": "shield_guardian_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Brass Dragon Wyrmling",
+    "challenge_rating": "1",
+    "type": "Dragon",
+    "slug": "brass_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Nalfeshnee",
+    "challenge_rating": "13",
+    "type": "Fiend",
+    "slug": "nalfeshnee_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Azer",
+    "challenge_rating": "2",
+    "type": "Elemental",
+    "slug": "azer_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Silver Dragon",
+    "challenge_rating": "9",
+    "type": "Dragon",
+    "slug": "young_silver_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Dretch",
+    "challenge_rating": 0.25,
+    "type": "Fiend",
+    "slug": "dretch_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Steam Mephit",
+    "challenge_rating": 0.5,
+    "type": "Elemental",
+    "slug": "steam_mephit_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Griffon",
+    "challenge_rating": "2",
+    "type": "Monstrosity",
+    "slug": "griffon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Badger, Giant",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "badger_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Blue Dragon",
+    "challenge_rating": "20",
+    "type": "Dragon",
+    "slug": "ancient_blue_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Barbed Devil",
+    "challenge_rating": "5",
+    "type": "Fiend",
+    "slug": "barbed_devil_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Blue Dragon",
+    "challenge_rating": "9",
+    "type": "Dragon",
+    "slug": "young_blue_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Rhinoceros",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "rhinoceros_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wild Warrior",
+    "challenge_rating": 0.125,
+    "type": "Humanoid",
+    "slug": "wild_warrior_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mummy",
+    "challenge_rating": "3",
+    "type": "Undead",
+    "slug": "mummy_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Earth Elemental",
+    "challenge_rating": "5",
+    "type": "Elemental",
+    "slug": "earth_elemental_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Stone Golem",
+    "challenge_rating": "10",
+    "type": "Construct",
+    "slug": "stone_golem_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Boar",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "boar_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Remorhaz",
+    "challenge_rating": "11",
+    "type": "Monstrosity",
+    "slug": "remorhaz_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Frog, Giant Poisonous",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "frog_giant_poisonous_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hydra",
+    "challenge_rating": "8",
+    "type": "Dragon",
+    "slug": "hydra_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Balara",
+    "challenge_rating": "6",
+    "type": "Undead",
+    "slug": "balara_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Dust Mephit",
+    "challenge_rating": 0.5,
+    "type": "Elemental",
+    "slug": "dust_mephit_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Elk, Giant",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "elk_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient White Dragon",
+    "challenge_rating": "17",
+    "type": "Dragon",
+    "slug": "ancient_white_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Horned Devil",
+    "challenge_rating": "11",
+    "type": "Fiend",
+    "slug": "horned_devil_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Pony",
+    "challenge_rating": 0.125,
+    "type": "Beast",
+    "slug": "pony_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ettin",
+    "challenge_rating": "4",
+    "type": "Giant",
+    "slug": "ettin_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Flesh Golem",
+    "challenge_rating": "5",
+    "type": "Construct",
+    "slug": "flesh_golem_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Rat, Swarm of Rats",
+    "challenge_rating": 0.25,
+    "type": "Swarm",
+    "slug": "rat_swarm_of_rats_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young Black Dragon",
+    "challenge_rating": "7",
+    "type": "Dragon",
+    "slug": "young_black_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wererat",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "wererat_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Octopus, Giant",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "octopus_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gray Ooze",
+    "challenge_rating": 0.5,
+    "type": "Ooze",
+    "slug": "gray_ooze_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Panther",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "panther_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Sila",
+    "challenge_rating": "11",
+    "type": "Elemental",
+    "slug": "sila_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Priest",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "priest_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Dryad",
+    "challenge_rating": "1",
+    "type": "Fey",
+    "slug": "dryad_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Chuul",
+    "challenge_rating": "4",
+    "type": "Aberration",
+    "slug": "chuul_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hell Hound",
+    "challenge_rating": "3",
+    "type": "Fiend",
+    "slug": "hell_hound_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Weasel",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "weasel_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Winter Wolf",
+    "challenge_rating": "3",
+    "type": "Monstrosity",
+    "slug": "winter_wolf_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Water Elemental",
+    "challenge_rating": "5",
+    "type": "Elemental",
+    "slug": "water_elemental_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hippocampus",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "hippocampus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Cloaker",
+    "challenge_rating": "8",
+    "type": "Aberration",
+    "slug": "cloaker_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Centaur",
+    "challenge_rating": "2",
+    "type": "Monstrosity",
+    "slug": "centaur_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bronze Dragon Wyrmling",
+    "challenge_rating": "2",
+    "type": "Dragon",
+    "slug": "bronze_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bat",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "bat_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gibbering Mouther",
+    "challenge_rating": "2",
+    "type": "Aberration",
+    "slug": "gibbering_mouther_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Gladiator",
+    "challenge_rating": "5",
+    "type": "Humanoid",
+    "slug": "gladiator_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Pegasus",
+    "challenge_rating": "2",
+    "type": "Celestial",
+    "slug": "pegasus_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Star Crow",
+    "challenge_rating": 0.25,
+    "type": "Aberration",
+    "slug": "star_crow_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Boar, Giant",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "boar_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Scout",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "scout_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Red Dragon",
+    "challenge_rating": "17",
+    "type": "Dragon",
+    "slug": "adult_red_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Spy",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "spy_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Deva",
+    "challenge_rating": "10",
+    "type": "Celestial",
+    "slug": "deva_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Copper Dragon Wyrmling",
+    "challenge_rating": "1",
+    "type": "Dragon",
+    "slug": "copper_dragon_wyrmling_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bat, Swarm of Bats",
+    "challenge_rating": 0.25,
+    "type": "Swarm",
+    "slug": "bat_swarm_of_bats_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Werewolf",
+    "challenge_rating": "3",
+    "type": "Humanoid",
+    "slug": "werewolf_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Snake, Constrictor",
+    "challenge_rating": 0.25,
+    "type": "Beast",
+    "slug": "snake_constrictor_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Darkmantle",
+    "challenge_rating": 0.5,
+    "type": "Monstrosity",
+    "slug": "darkmantle_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Otyugh",
+    "challenge_rating": "5",
+    "type": "Aberration",
+    "slug": "otyugh_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mage",
+    "challenge_rating": "6",
+    "type": "Humanoid",
+    "slug": "mage_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Young White Dragon",
+    "challenge_rating": "6",
+    "type": "Dragon",
+    "slug": "young_white_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Tiger, Saber-Toothed",
+    "challenge_rating": "2",
+    "type": "Beast",
+    "slug": "tiger_sabertoothed_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Rakshasa",
+    "challenge_rating": "13",
+    "type": "Fiend",
+    "slug": "rakshasa_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wolf, Dire",
+    "challenge_rating": "1",
+    "type": "Beast",
+    "slug": "wolf_dire_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Will-o\u2019-Wisp",
+    "challenge_rating": "2",
+    "type": "Undead",
+    "slug": "willowisp_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Quasit",
+    "challenge_rating": "1",
+    "type": "Fiend",
+    "slug": "quasit_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Cat",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "cat_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Golmana",
+    "challenge_rating": "7",
+    "type": "Fiend",
+    "slug": "golmana_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Duergar",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "duergar_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Unicorn",
+    "challenge_rating": "5",
+    "type": "Celestial",
+    "slug": "unicorn_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Medusa",
+    "challenge_rating": "6",
+    "type": "Monstrosity",
+    "slug": "medusa_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Wood Herald",
+    "challenge_rating": 0.5,
+    "type": "Plant",
+    "slug": "wood_herald_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Skeleton",
+    "challenge_rating": 0.25,
+    "type": "Undead",
+    "slug": "skeleton_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Red Dragon",
+    "challenge_rating": "21",
+    "type": "Dragon",
+    "slug": "ancient_red_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Manticore",
+    "challenge_rating": "3",
+    "type": "Monstrosity",
+    "slug": "manticore_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Crocodile",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "crocodile_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Unska",
+    "challenge_rating": "5",
+    "type": "Fiend",
+    "slug": "unska_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Merfolk",
+    "challenge_rating": 0.125,
+    "type": "Humanoid",
+    "slug": "merfolk_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ancient Black Dragon",
+    "challenge_rating": "20",
+    "type": "Dragon",
+    "slug": "ancient_black_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Death Knight",
+    "challenge_rating": "8",
+    "type": "Undead",
+    "slug": "death_knight_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Mage Apprentice",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "mage_apprentice_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Roc",
+    "challenge_rating": "11",
+    "type": "Monstrosity",
+    "slug": "roc_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Skullbloom",
+    "challenge_rating": 0.5,
+    "type": "Plant",
+    "slug": "skullbloom_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bandit Captain",
+    "challenge_rating": "2",
+    "type": "Humanoid",
+    "slug": "bandit_captain_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Cloud Giant",
+    "challenge_rating": "9",
+    "type": "Giant",
+    "slug": "cloud_giant_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Owl",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "owl_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Sahuagin",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "sahuagin_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Blue Dragon",
+    "challenge_rating": "16",
+    "type": "Dragon",
+    "slug": "adult_blue_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ice Mephit",
+    "challenge_rating": 0.5,
+    "type": "Elemental",
+    "slug": "ice_mephit_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Flinderbeast",
+    "challenge_rating": "1",
+    "type": "Fey",
+    "slug": "flinderbeast_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Hawk",
+    "challenge_rating": "0",
+    "type": "Beast",
+    "slug": "hawk_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Balor",
+    "challenge_rating": "19",
+    "type": "Fiend",
+    "slug": "balor_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Adult Brass Dragon",
+    "challenge_rating": "13",
+    "type": "Dragon",
+    "slug": "adult_brass_dragon_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Shark, Reef",
+    "challenge_rating": 0.5,
+    "type": "Beast",
+    "slug": "shark_reef_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Assassin",
+    "challenge_rating": "8",
+    "type": "Humanoid",
+    "slug": "assassin_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Bugbear",
+    "challenge_rating": "1",
+    "type": "Humanoid",
+    "slug": "bugbear_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Deep Gnome",
+    "challenge_rating": 0.5,
+    "type": "Humanoid",
+    "slug": "deep_gnome_bf",
+    "document__title": "Black Flag"
+  },
+  {
+    "name": "Ogre Zombie",
+    "challenge_rating": "2",
+    "type": "Undead",
+    "slug": "ogre_zombie_bf",
+    "document__title": "Black Flag"
   }
 ]
