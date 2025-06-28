@@ -143416,2302 +143416,3881 @@
     "challenge_rating": "13",
     "type": "Dragon",
     "slug": "adult_white_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 200,
+    "init": 10,
+    "cr": 13.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Goblin Warrior",
     "challenge_rating": 0.25,
     "type": "Fey",
     "slug": "goblin_warrior_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 10,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Tarrasque",
     "challenge_rating": "30",
     "type": "Monstrosity",
     "slug": "tarrasque_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 25,
+    "hp": 697,
+    "init": 18,
+    "cr": 30.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Knight",
     "challenge_rating": "3",
     "type": "Humanoid",
     "slug": "knight_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 52,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Warhorse Skeleton",
     "challenge_rating": 0.5,
     "type": "Undead",
     "slug": "warhorse_skeleton_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 22,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Solar",
     "challenge_rating": "21",
     "type": "Celestial",
     "slug": "solar_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 21,
+    "hp": 297,
+    "init": 20,
+    "cr": 21.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Vrock",
     "challenge_rating": "6",
     "type": "Fiend",
     "slug": "vrock_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 152,
+    "init": 2,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Lizard",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "giant_lizard_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 19,
+    "init": 1,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Fire Beetle",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "giant_fire_beetle_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 4,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Sphinx of Valor",
     "challenge_rating": "17",
     "type": "Celestial",
     "slug": "sphinx_of_valor_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 199,
+    "init": 4,
+    "cr": 17.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Sea Hag",
     "challenge_rating": "2",
     "type": "Fey",
     "slug": "sea_hag_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 52,
+    "init": 1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Sahuagin Warrior",
     "challenge_rating": 0.5,
     "type": "Fiend",
     "slug": "sahuagin_warrior_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 22,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Owl",
     "challenge_rating": 0.25,
     "type": "Celestial",
     "slug": "giant_owl_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 19,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Werebear",
     "challenge_rating": "5",
     "type": "Monstrosity",
     "slug": "werebear_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 135,
+    "init": 3,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Flying Snake",
     "challenge_rating": 0.125,
     "type": "Monstrosity",
     "slug": "flying_snake_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 5,
+    "init": 2,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Invisible Stalker",
     "challenge_rating": "6",
     "type": "Elemental",
     "slug": "invisible_stalker_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 97,
+    "init": 7,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ochre Jelly",
     "challenge_rating": "2",
     "type": "Ooze",
     "slug": "ochre_jelly_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 8,
+    "hp": 52,
+    "init": -2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Mule",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "mule_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 11,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Dire Wolf",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "dire_wolf_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 22,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Swarm of Ravens",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "swarm_of_ravens_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 11,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Druid",
     "challenge_rating": "2",
     "type": "Humanoid",
     "slug": "druid_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 44,
+    "init": 1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Red Dragon",
     "challenge_rating": "10",
     "type": "Dragon",
     "slug": "young_red_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 178,
+    "init": 4,
+    "cr": 10.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Guard",
     "challenge_rating": 0.125,
     "type": "Humanoid",
     "slug": "guard_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 11,
+    "init": 1,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Reef Shark",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "reef_shark_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 22,
+    "init": 2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Gold Dragon",
     "challenge_rating": "10",
     "type": "Dragon",
     "slug": "young_gold_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 178,
+    "init": 6,
+    "cr": 10.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bugbear Warrior",
     "challenge_rating": "1",
     "type": "Fey",
     "slug": "bugbear_warrior_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 33,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Drider",
     "challenge_rating": "6",
     "type": "Monstrosity",
     "slug": "drider_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 123,
+    "init": 4,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Black Pudding",
     "challenge_rating": "4",
     "type": "Ooze",
     "slug": "black_pudding_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 7,
+    "hp": 68,
+    "init": -3,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Green Dragon Wyrmling",
     "challenge_rating": "2",
     "type": "Dragon",
     "slug": "green_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 38,
+    "init": 3,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Scorpion",
     "challenge_rating": "3",
     "type": "Beast",
     "slug": "giant_scorpion_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 52,
+    "init": 1,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Gold Dragon",
     "challenge_rating": "24",
     "type": "Dragon",
     "slug": "ancient_gold_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 22,
+    "hp": 546,
+    "init": 16,
+    "cr": 24.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Vampire Spawn",
     "challenge_rating": "5",
     "type": "Undead",
     "slug": "vampire_spawn_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 90,
+    "init": 3,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Basilisk",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "basilisk_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 52,
+    "init": -1,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Mastiff",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "mastiff_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 5,
+    "init": 2,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ankylosaurus",
     "challenge_rating": "3",
     "type": "Beast",
     "slug": "ankylosaurus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 68,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Brass Dragon",
     "challenge_rating": "6",
     "type": "Dragon",
     "slug": "young_brass_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 110,
+    "init": 3,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Awakened Shrub",
     "challenge_rating": "0",
     "type": "Plant",
     "slug": "awakened_shrub_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 9,
+    "hp": 10,
+    "init": -1,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Roper",
     "challenge_rating": "5",
     "type": "Aberration",
     "slug": "roper_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 20,
+    "hp": 93,
+    "init": 5,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Chimera",
     "challenge_rating": "6",
     "type": "Monstrosity",
     "slug": "chimera_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 114,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gold Dragon Wyrmling",
     "challenge_rating": "3",
     "type": "Dragon",
     "slug": "gold_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 60,
+    "init": 4,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Grimlock",
     "challenge_rating": 0.25,
     "type": "Aberration",
     "slug": "grimlock_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 11,
+    "init": 1,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Blood Hawk",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "blood_hawk_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 7,
+    "init": 2,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Troll",
     "challenge_rating": "5",
     "type": "Giant",
     "slug": "troll_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 94,
+    "init": 1,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Sprite",
     "challenge_rating": 0.25,
     "type": "Fey",
     "slug": "sprite_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 10,
+    "init": 4,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Tough",
     "challenge_rating": 0.5,
     "type": "Humanoid",
     "slug": "tough_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 32,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Bat",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "giant_bat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 22,
+    "init": 3,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hyena",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "hyena_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 5,
+    "init": 1,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Satyr",
     "challenge_rating": 0.5,
     "type": "Fey",
     "slug": "satyr_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 31,
+    "init": 3,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Efreeti",
     "challenge_rating": "11",
     "type": "Elemental",
     "slug": "efreeti_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 212,
+    "init": 1,
+    "cr": 11.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Kobold Warrior",
     "challenge_rating": 0.125,
     "type": "Dragon",
     "slug": "kobold_warrior_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 7,
+    "init": 2,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Black Dragon",
     "challenge_rating": "14",
     "type": "Dragon",
     "slug": "adult_black_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 195,
+    "init": 12,
+    "cr": 14.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Owlbear",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "owlbear_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 59,
+    "init": 1,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Badger",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "badger_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Tyrannosaurus Rex",
     "challenge_rating": "8",
     "type": "Beast",
     "slug": "tyrannosaurus_rex_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 136,
+    "init": 3,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Mimic",
     "challenge_rating": "2",
     "type": "Monstrosity",
     "slug": "mimic_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 58,
+    "init": 3,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Frog",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "frog_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 1,
+    "init": 1,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Animated Flying Sword",
     "challenge_rating": 0.25,
     "type": "Construct",
     "slug": "animated_flying_sword_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 14,
+    "init": 4,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Cockatrice",
     "challenge_rating": 0.5,
     "type": "Monstrosity",
     "slug": "cockatrice_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 22,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Berserker",
     "challenge_rating": "2",
     "type": "Humanoid",
     "slug": "berserker_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 67,
+    "init": 1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Animated Rug of Smothering",
     "challenge_rating": "2",
     "type": "Construct",
     "slug": "animated_rug_of_smothering_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 27,
+    "init": 4,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ettercap",
     "challenge_rating": "2",
     "type": "Monstrosity",
     "slug": "ettercap_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 44,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Purple Worm",
     "challenge_rating": "15",
     "type": "Monstrosity",
     "slug": "purple_worm_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 247,
+    "init": 3,
+    "cr": 15.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Fire Giant",
     "challenge_rating": "9",
     "type": "Giant",
     "slug": "fire_giant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 162,
+    "init": 3,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Archelon",
     "challenge_rating": "4",
     "type": "Beast",
     "slug": "archelon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 90,
+    "init": 3,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Wight",
     "challenge_rating": "3",
     "type": "Undead",
     "slug": "wight_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 82,
+    "init": 4,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bandit",
     "challenge_rating": 0.125,
     "type": "Humanoid",
     "slug": "bandit_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 11,
+    "init": 1,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Eagle",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "eagle_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 4,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Boar",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "giant_boar_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 42,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Specter",
     "challenge_rating": "1",
     "type": "Undead",
     "slug": "specter_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 22,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Silver Dragon Wyrmling",
     "challenge_rating": "2",
     "type": "Dragon",
     "slug": "silver_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 45,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Animated Armor",
     "challenge_rating": "1",
     "type": "Construct",
     "slug": "animated_armor_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 33,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Red Dragon Wyrmling",
     "challenge_rating": "4",
     "type": "Dragon",
     "slug": "red_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 75,
+    "init": 2,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Oni",
     "challenge_rating": "7",
     "type": "Fiend",
     "slug": "oni_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 119,
+    "cr": 7.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Tough Boss",
     "challenge_rating": "4",
     "type": "Humanoid",
     "slug": "tough_boss_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 82,
+    "init": 2,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Sphinx of Lore",
     "challenge_rating": "11",
     "type": "Celestial",
     "slug": "sphinx_of_lore_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 170,
+    "init": 6,
+    "cr": 11.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ankheg",
     "challenge_rating": "2",
     "type": "Monstrosity",
     "slug": "ankheg_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 45,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Saber-Toothed Tiger",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "sabertoothed_tiger_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 52,
+    "init": 3,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Brass Dragon",
     "challenge_rating": "20",
     "type": "Dragon",
     "slug": "ancient_brass_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 20,
+    "hp": 332,
+    "init": 12,
+    "cr": 20.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Spirit Naga",
     "challenge_rating": "8",
     "type": "Fiend",
     "slug": "spirit_naga_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 135,
+    "init": 3,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Scorpion",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "scorpion_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 1,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Silver Dragon",
     "challenge_rating": "23",
     "type": "Dragon",
     "slug": "ancient_silver_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 22,
+    "hp": 468,
+    "init": 14,
+    "cr": 23.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Spider",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "spider_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 1,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Green Dragon",
     "challenge_rating": "15",
     "type": "Dragon",
     "slug": "adult_green_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 207,
+    "init": 11,
+    "cr": 15.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Brown Bear",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "brown_bear_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 22,
+    "init": 1,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Centipede",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "giant_centipede_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 9,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hill Giant",
     "challenge_rating": "5",
     "type": "Giant",
     "slug": "hill_giant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 105,
+    "init": 2,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Black Bear",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "black_bear_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 19,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Octopus",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "giant_octopus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 45,
+    "init": 1,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hezrou",
     "challenge_rating": "8",
     "type": "Fiend",
     "slug": "hezrou_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 157,
+    "init": 6,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Imp",
     "challenge_rating": "1",
     "type": "Fiend",
     "slug": "imp_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 21,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Vulture",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "vulture_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Pit Fiend",
     "challenge_rating": "20",
     "type": "Fiend",
     "slug": "pit_fiend_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 21,
+    "hp": 337,
+    "init": 14,
+    "cr": 20.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Wereboar",
     "challenge_rating": "4",
     "type": "Monstrosity",
     "slug": "wereboar_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 97,
+    "init": 2,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Azer Sentinel",
     "challenge_rating": "2",
     "type": "Elemental",
     "slug": "azer_sentinel_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 39,
+    "init": 1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Swarm of Bats",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "swarm_of_bats_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 11,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gnoll Warrior",
     "challenge_rating": 0.5,
     "type": "Fiend",
     "slug": "gnoll_warrior_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 27,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Goblin Boss",
     "challenge_rating": "1",
     "type": "Fey",
     "slug": "goblin_boss_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 21,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Elk",
     "challenge_rating": "2",
     "type": "Celestial",
     "slug": "giant_elk_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 42,
+    "init": 6,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Storm Giant",
     "challenge_rating": "13",
     "type": "Giant",
     "slug": "storm_giant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 230,
+    "init": 7,
+    "cr": 13.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Phase Spider",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "phase_spider_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 45,
+    "init": 3,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Camel",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "camel_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 17,
+    "init": -1,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Baboon",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "baboon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 3,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Constrictor Snake",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "constrictor_snake_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 13,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Troll Limb",
     "challenge_rating": 0.5,
     "type": "Giant",
     "slug": "troll_limb_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 14,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Couatl",
     "challenge_rating": "4",
     "type": "Celestial",
     "slug": "couatl_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 60,
+    "init": 5,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Planetar",
     "challenge_rating": "16",
     "type": "Celestial",
     "slug": "planetar_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 262,
+    "init": 10,
+    "cr": 16.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Weretiger",
     "challenge_rating": "4",
     "type": "Monstrosity",
     "slug": "weretiger_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 120,
+    "init": 2,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ghoul",
     "challenge_rating": "1",
     "type": "Undead",
     "slug": "ghoul_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 22,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Copper Dragon",
     "challenge_rating": "7",
     "type": "Dragon",
     "slug": "young_copper_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 119,
+    "init": 4,
+    "cr": 7.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Iron Golem",
     "challenge_rating": "16",
     "type": "Construct",
     "slug": "iron_golem_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 20,
+    "hp": 252,
+    "init": 9,
+    "cr": 16.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Violet Fungus",
     "challenge_rating": 0.25,
     "type": "Plant",
     "slug": "violet_fungus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 5,
+    "hp": 18,
+    "init": -5,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Green Hag",
     "challenge_rating": "3",
     "type": "Fey",
     "slug": "green_hag_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 82,
+    "init": 1,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Stone Giant",
     "challenge_rating": "7",
     "type": "Giant",
     "slug": "stone_giant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 126,
+    "init": 5,
+    "cr": 7.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Goblin Minion",
     "challenge_rating": 0.125,
     "type": "Fey",
     "slug": "goblin_minion_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 7,
+    "init": 2,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Wolf",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "wolf_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 11,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Lemure",
     "challenge_rating": "0",
     "type": "Fiend",
     "slug": "lemure_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 9,
+    "hp": 9,
+    "init": -3,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Night Hag",
     "challenge_rating": "5",
     "type": "Fiend",
     "slug": "night_hag_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 112,
+    "init": 5,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Gold Dragon",
     "challenge_rating": "17",
     "type": "Dragon",
     "slug": "adult_gold_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 243,
+    "init": 14,
+    "cr": 17.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Swarm of Crawling Claws",
     "challenge_rating": "3",
     "type": "Undead",
     "slug": "swarm_of_crawling_claws_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 49,
+    "init": 2,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Shambling Mound",
     "challenge_rating": "5",
     "type": "Plant",
     "slug": "shambling_mound_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 110,
+    "init": -1,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Bronze Dragon",
     "challenge_rating": "8",
     "type": "Dragon",
     "slug": "young_bronze_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 142,
+    "init": 3,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Blink Dog",
     "challenge_rating": 0.25,
     "type": "Fey",
     "slug": "blink_dog_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 22,
+    "init": 3,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Ape",
     "challenge_rating": "7",
     "type": "Beast",
     "slug": "giant_ape_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 168,
+    "init": 5,
+    "cr": 7.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Axe Beak",
     "challenge_rating": 0.25,
     "type": "Monstrosity",
     "slug": "axe_beak_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 19,
+    "init": 1,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Elephant",
     "challenge_rating": "4",
     "type": "Beast",
     "slug": "elephant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 76,
+    "init": -1,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Sphinx of Wonder",
     "challenge_rating": "1",
     "type": "Celestial",
     "slug": "sphinx_of_wonder_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 24,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Fire Elemental",
     "challenge_rating": "5",
     "type": "Elemental",
     "slug": "fire_elemental_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 93,
+    "init": 3,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Triceratops",
     "challenge_rating": "5",
     "type": "Beast",
     "slug": "triceratops_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 114,
+    "init": -1,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Salamander",
     "challenge_rating": "5",
     "type": "Elemental",
     "slug": "salamander_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 90,
+    "init": 2,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Wyvern",
     "challenge_rating": "6",
     "type": "Dragon",
     "slug": "wyvern_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 127,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Archmage",
     "challenge_rating": "12",
     "type": "Humanoid",
     "slug": "archmage_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 170,
+    "init": 6,
+    "cr": 12.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Harpy",
     "challenge_rating": "1",
     "type": "Monstrosity",
     "slug": "harpy_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 38,
+    "init": 1,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Venomous Snake",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "venomous_snake_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 5,
+    "init": 2,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Aboleth",
     "challenge_rating": "10",
     "type": "Aberration",
     "slug": "aboleth_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 150,
+    "init": 7,
+    "cr": 10.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Mammoth",
     "challenge_rating": "6",
     "type": "Beast",
     "slug": "mammoth_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 126,
+    "init": 2,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Djinni",
     "challenge_rating": "11",
     "type": "Elemental",
     "slug": "djinni_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 218,
+    "init": 2,
+    "cr": 11.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Pirate",
     "challenge_rating": "1",
     "type": "Humanoid",
     "slug": "pirate_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 33,
+    "init": 5,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Zombie",
     "challenge_rating": 0.25,
     "type": "Undead",
     "slug": "zombie_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 8,
+    "hp": 15,
+    "init": -2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bone Devil",
     "challenge_rating": "9",
     "type": "Fiend",
     "slug": "bone_devil_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 161,
+    "init": 7,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Goat",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "goat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 4,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Vampire",
     "challenge_rating": "13",
     "type": "Undead",
     "slug": "vampire_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 195,
+    "init": 14,
+    "cr": 13.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Copper Dragon",
     "challenge_rating": "14",
     "type": "Dragon",
     "slug": "adult_copper_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 184,
+    "init": 11,
+    "cr": 14.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Clay Golem",
     "challenge_rating": "9",
     "type": "Construct",
     "slug": "clay_golem_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 123,
+    "init": 3,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Cultist",
     "challenge_rating": 0.125,
     "type": "Humanoid",
     "slug": "cultist_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 9,
+    "init": 1,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Succubus",
     "challenge_rating": "4",
     "type": "Fiend",
     "slug": "succubus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 71,
+    "init": 3,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Frost Giant",
     "challenge_rating": "8",
     "type": "Giant",
     "slug": "frost_giant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 149,
+    "init": 2,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Behir",
     "challenge_rating": "11",
     "type": "Monstrosity",
     "slug": "behir_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 168,
+    "init": 3,
+    "cr": 11.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Venomous Snake",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "giant_venomous_snake_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 11,
+    "init": 4,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Warhorse",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "warhorse_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 19,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Magmin",
     "challenge_rating": 0.5,
     "type": "Elemental",
     "slug": "magmin_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 13,
+    "init": 2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Rat",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "rat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 1,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bearded Devil",
     "challenge_rating": "3",
     "type": "Fiend",
     "slug": "bearded_devil_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 58,
+    "init": 2,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Polar Bear",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "polar_bear_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 42,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Crab",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "giant_crab_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 13,
+    "init": 1,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Cultist Fanatic",
     "challenge_rating": "2",
     "type": "Humanoid",
     "slug": "cultist_fanatic_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 44,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Magma Mephit",
     "challenge_rating": 0.5,
     "type": "Elemental",
     "slug": "magma_mephit_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 18,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Swarm of Venomous Snakes",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "swarm_of_venomous_snakes_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 36,
+    "init": 4,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Dragon Turtle",
     "challenge_rating": "17",
     "type": "Dragon",
     "slug": "dragon_turtle_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 20,
+    "hp": 356,
+    "init": 6,
+    "cr": 17.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Shadow",
     "challenge_rating": 0.5,
     "type": "Undead",
     "slug": "shadow_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 27,
+    "init": 2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hippogriff",
     "challenge_rating": "1",
     "type": "Monstrosity",
     "slug": "hippogriff_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 26,
+    "init": 1,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Weasel",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "giant_weasel_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 9,
+    "init": 3,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Rust Monster",
     "challenge_rating": 0.5,
     "type": "Monstrosity",
     "slug": "rust_monster_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 33,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Bronze Dragon",
     "challenge_rating": "15",
     "type": "Dragon",
     "slug": "adult_bronze_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 212,
+    "init": 10,
+    "cr": 15.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ghost",
     "challenge_rating": "4",
     "type": "Undead",
     "slug": "ghost_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 45,
+    "init": 1,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hobgoblin Captain",
     "challenge_rating": "3",
     "type": "Fey",
     "slug": "hobgoblin_captain_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 58,
+    "init": 4,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Erinyes",
     "challenge_rating": "12",
     "type": "Fiend",
     "slug": "erinyes_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 178,
+    "init": 7,
+    "cr": 12.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Marilith",
     "challenge_rating": "16",
     "type": "Fiend",
     "slug": "marilith_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 220,
+    "init": 10,
+    "cr": 16.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bugbear Stalker",
     "challenge_rating": "3",
     "type": "Fey",
     "slug": "bugbear_stalker_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 65,
+    "init": 2,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Awakened Tree",
     "challenge_rating": "2",
     "type": "Plant",
     "slug": "awakened_tree_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 59,
+    "init": -2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Lion",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "lion_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 22,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Plesiosaurus",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "plesiosaurus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 68,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Constrictor Snake",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "giant_constrictor_snake_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 60,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gargoyle",
     "challenge_rating": "2",
     "type": "Elemental",
     "slug": "gargoyle_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 67,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Badger",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "giant_badger_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 15,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Green Dragon",
     "challenge_rating": "22",
     "type": "Dragon",
     "slug": "ancient_green_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 21,
+    "hp": 402,
+    "init": 15,
+    "cr": 22.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Death Dog",
     "challenge_rating": "1",
     "type": "Monstrosity",
     "slug": "death_dog_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 39,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Minotaur Skeleton",
     "challenge_rating": "2",
     "type": "Undead",
     "slug": "minotaur_skeleton_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 45,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Nightmare",
     "challenge_rating": "3",
     "type": "Fiend",
     "slug": "nightmare_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 68,
+    "init": 2,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gorgon",
     "challenge_rating": "5",
     "type": "Construct",
     "slug": "gorgon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 114,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Homunculus",
     "challenge_rating": "0",
     "type": "Construct",
     "slug": "homunculus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 4,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Seahorse",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "giant_seahorse_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 16,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Wolf Spider",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "giant_wolf_spider_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 11,
+    "init": 3,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Rat",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "giant_rat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 7,
+    "init": 3,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Guard Captain",
     "challenge_rating": "4",
     "type": "Humanoid",
     "slug": "guard_captain_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 75,
+    "init": 4,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Crab",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "crab_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 3,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Air Elemental",
     "challenge_rating": "5",
     "type": "Elemental",
     "slug": "air_elemental_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 90,
+    "init": 5,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hunter Shark",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "hunter_shark_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 45,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Killer Whale",
     "challenge_rating": "3",
     "type": "Beast",
     "slug": "killer_whale_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 90,
+    "init": 2,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Crocodile",
     "challenge_rating": "5",
     "type": "Beast",
     "slug": "giant_crocodile_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 85,
+    "init": -1,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Black Dragon Wyrmling",
     "challenge_rating": "2",
     "type": "Dragon",
     "slug": "black_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 33,
+    "init": 4,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Commoner",
     "challenge_rating": "0",
     "type": "Humanoid",
     "slug": "commoner_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 4,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Kraken",
     "challenge_rating": "23",
     "type": "Monstrosity",
     "slug": "kraken_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 481,
+    "init": 14,
+    "cr": 23.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Vulture",
     "challenge_rating": "1",
     "type": "Monstrosity",
     "slug": "giant_vulture_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 25,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Guardian Naga",
     "challenge_rating": "10",
     "type": "Celestial",
     "slug": "guardian_naga_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 136,
+    "init": 4,
+    "cr": 10.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Silver Dragon",
     "challenge_rating": "16",
     "type": "Dragon",
     "slug": "adult_silver_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 216,
+    "init": 10,
+    "cr": 16.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Deer",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "deer_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 4,
+    "init": 3,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ice Devil",
     "challenge_rating": "14",
     "type": "Fiend",
     "slug": "ice_devil_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 228,
+    "init": 7,
+    "cr": 14.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Goat",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "giant_goat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 19,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Chain Devil",
     "challenge_rating": "8",
     "type": "Fiend",
     "slug": "chain_devil_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 85,
+    "init": 5,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Jackal",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "jackal_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 3,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Pseudodragon",
     "challenge_rating": 0.25,
     "type": "Dragon",
     "slug": "pseudodragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 10,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Riding Horse",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "riding_horse_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 13,
+    "init": 1,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Blue Dragon Wyrmling",
     "challenge_rating": "3",
     "type": "Dragon",
     "slug": "blue_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 65,
+    "init": 2,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Swarm of Piranhas",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "swarm_of_piranhas_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 28,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Mummy Lord",
     "challenge_rating": "15",
     "type": "Undead",
     "slug": "mummy_lord_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 187,
+    "init": 10,
+    "cr": 15.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Lamia",
     "challenge_rating": "4",
     "type": "Fiend",
     "slug": "lamia_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 97,
+    "init": 1,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Bronze Dragon",
     "challenge_rating": "22",
     "type": "Dragon",
     "slug": "ancient_bronze_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 22,
+    "hp": 444,
+    "init": 14,
+    "cr": 22.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Green Dragon",
     "challenge_rating": "8",
     "type": "Dragon",
     "slug": "young_green_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 136,
+    "init": 4,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ape",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "ape_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 19,
+    "init": 2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Centaur Trooper",
     "challenge_rating": "2",
     "type": "Fey",
     "slug": "centaur_trooper_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 45,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ghast",
     "challenge_rating": "2",
     "type": "Undead",
     "slug": "ghast_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 36,
+    "init": 3,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Tiger",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "tiger_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 30,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Glabrezu",
     "challenge_rating": "9",
     "type": "Fiend",
     "slug": "glabrezu_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 189,
+    "init": 6,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Shark",
     "challenge_rating": "5",
     "type": "Beast",
     "slug": "giant_shark_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 92,
+    "init": 3,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Stirge",
     "challenge_rating": 0.125,
     "type": "Monstrosity",
     "slug": "stirge_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 5,
+    "init": 3,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Worg",
     "challenge_rating": 0.5,
     "type": "Fey",
     "slug": "worg_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 26,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Treant",
     "challenge_rating": "9",
     "type": "Plant",
     "slug": "treant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 138,
+    "init": 3,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Grick",
     "challenge_rating": "2",
     "type": "Aberration",
     "slug": "grick_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 54,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Copper Dragon",
     "challenge_rating": "21",
     "type": "Dragon",
     "slug": "ancient_copper_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 21,
+    "hp": 367,
+    "init": 15,
+    "cr": 21.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Wraith",
     "challenge_rating": "5",
     "type": "Undead",
     "slug": "wraith_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 67,
+    "init": 3,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Merrow",
     "challenge_rating": "2",
     "type": "Monstrosity",
     "slug": "merrow_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 45,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bulette",
     "challenge_rating": "5",
     "type": "Monstrosity",
     "slug": "bulette_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 94,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gelatinous Cube",
     "challenge_rating": "2",
     "type": "Ooze",
     "slug": "gelatinous_cube_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 6,
+    "hp": 63,
+    "init": -4,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Lizard",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "lizard_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Seahorse",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "seahorse_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 1,
+    "init": 1,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "White Dragon Wyrmling",
     "challenge_rating": "2",
     "type": "Dragon",
     "slug": "white_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 32,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ogre",
     "challenge_rating": "2",
     "type": "Giant",
     "slug": "ogre_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 68,
+    "init": -1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Allosaurus",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "allosaurus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 51,
+    "init": 1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Raven",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "raven_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 2,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Lich",
     "challenge_rating": "21",
     "type": "Undead",
     "slug": "lich_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 20,
+    "hp": 315,
+    "init": 17,
+    "cr": 21.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Xorn",
     "challenge_rating": "5",
     "type": "Elemental",
     "slug": "xorn_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 84,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Noble",
     "challenge_rating": 0.125,
     "type": "Humanoid",
     "slug": "noble_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 9,
+    "init": 1,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Elk",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "elk_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 11,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Shield Guardian",
     "challenge_rating": "7",
     "type": "Construct",
     "slug": "shield_guardian_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 142,
+    "init": -1,
+    "cr": 7.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Brass Dragon Wyrmling",
     "challenge_rating": "1",
     "type": "Dragon",
     "slug": "brass_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 22,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Nalfeshnee",
     "challenge_rating": "13",
     "type": "Fiend",
     "slug": "nalfeshnee_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 184,
+    "init": 5,
+    "cr": 13.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Silver Dragon",
     "challenge_rating": "9",
     "type": "Dragon",
     "slug": "young_silver_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 168,
+    "init": 4,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Dretch",
     "challenge_rating": 0.25,
     "type": "Fiend",
     "slug": "dretch_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 18,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Steam Mephit",
     "challenge_rating": 0.25,
     "type": "Elemental",
     "slug": "steam_mephit_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 17,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Griffon",
     "challenge_rating": "2",
     "type": "Monstrosity",
     "slug": "griffon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 59,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Blue Dragon",
     "challenge_rating": "23",
     "type": "Dragon",
     "slug": "ancient_blue_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 22,
+    "hp": 481,
+    "init": 14,
+    "cr": 23.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Barbed Devil",
     "challenge_rating": "5",
     "type": "Fiend",
     "slug": "barbed_devil_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 110,
+    "init": 3,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Incubus",
     "challenge_rating": "4",
     "type": "Fiend",
     "slug": "incubus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 66,
+    "init": 3,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Blue Dragon",
     "challenge_rating": "9",
     "type": "Dragon",
     "slug": "young_blue_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 152,
+    "init": 4,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Rhinoceros",
     "challenge_rating": "2",
     "type": "Beast",
     "slug": "rhinoceros_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 45,
+    "init": -1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Piranha",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "piranha_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 1,
+    "init": 3,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Mummy",
     "challenge_rating": "3",
     "type": "Undead",
     "slug": "mummy_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 58,
+    "init": -1,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Vampire Familiar",
     "challenge_rating": "3",
     "type": "Humanoid",
     "slug": "vampire_familiar_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 65,
+    "init": 5,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Earth Elemental",
     "challenge_rating": "5",
     "type": "Elemental",
     "slug": "earth_elemental_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 147,
+    "init": -1,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Stone Golem",
     "challenge_rating": "10",
     "type": "Construct",
     "slug": "stone_golem_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 220,
+    "init": 3,
+    "cr": 10.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Boar",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "boar_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 13,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Remorhaz",
     "challenge_rating": "11",
     "type": "Monstrosity",
     "slug": "remorhaz_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 195,
+    "init": 5,
+    "cr": 11.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hydra",
     "challenge_rating": "8",
     "type": "Monstrosity",
     "slug": "hydra_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 184,
+    "init": 4,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Dust Mephit",
     "challenge_rating": 0.5,
     "type": "Elemental",
     "slug": "dust_mephit_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 17,
+    "init": 2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Toad",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "giant_toad_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 39,
+    "init": 1,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient White Dragon",
     "challenge_rating": "20",
     "type": "Dragon",
     "slug": "ancient_white_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 20,
+    "hp": 333,
+    "init": 12,
+    "cr": 20.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Horned Devil",
     "challenge_rating": "11",
     "type": "Fiend",
     "slug": "horned_devil_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 199,
+    "init": 7,
+    "cr": 11.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Pony",
     "challenge_rating": 0.125,
     "type": "Beast",
     "slug": "pony_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 11,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Swarm of Rats",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "swarm_of_rats_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 14,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Warrior Infantry",
     "challenge_rating": 0.125,
     "type": "Humanoid",
     "slug": "warrior_infantry_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 9,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ettin",
     "challenge_rating": "4",
     "type": "Giant",
     "slug": "ettin_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 85,
+    "init": -1,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Flesh Golem",
     "challenge_rating": "5",
     "type": "Construct",
     "slug": "flesh_golem_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 9,
+    "hp": 127,
+    "init": -1,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young Black Dragon",
     "challenge_rating": "7",
     "type": "Dragon",
     "slug": "young_black_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 127,
+    "init": 5,
+    "cr": 7.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Draft Horse",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "draft_horse_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 10,
+    "hp": 15,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Eagle",
     "challenge_rating": "1",
     "type": "Celestial",
     "slug": "giant_eagle_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 26,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Wererat",
     "challenge_rating": "2",
     "type": "Monstrosity",
     "slug": "wererat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 60,
+    "init": 3,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gray Ooze",
     "challenge_rating": 0.5,
     "type": "Ooze",
     "slug": "gray_ooze_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 9,
+    "hp": 22,
+    "init": -2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Panther",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "panther_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 13,
+    "init": 3,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Priest",
     "challenge_rating": "2",
     "type": "Humanoid",
     "slug": "priest_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 38,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Dryad",
     "challenge_rating": "1",
     "type": "Fey",
     "slug": "dryad_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 22,
+    "init": 1,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Chuul",
     "challenge_rating": "4",
     "type": "Aberration",
     "slug": "chuul_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 76,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hell Hound",
     "challenge_rating": "3",
     "type": "Fiend",
     "slug": "hell_hound_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 58,
+    "init": 1,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Half-Dragon",
     "challenge_rating": "5",
     "type": "Dragon",
     "slug": "halfdragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 105,
+    "init": 5,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Weasel",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "weasel_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 1,
+    "init": 3,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Winter Wolf",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "winter_wolf_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 75,
+    "init": 1,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Swarm of Insects",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "swarm_of_insects_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 19,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Water Elemental",
     "challenge_rating": "5",
     "type": "Elemental",
     "slug": "water_elemental_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 114,
+    "init": 2,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Cloaker",
     "challenge_rating": "8",
     "type": "Aberration",
     "slug": "cloaker_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 91,
+    "init": 5,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Merfolk Skirmisher",
     "challenge_rating": 0.125,
     "type": "Elemental",
     "slug": "merfolk_skirmisher_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 11,
+    "init": 1,
+    "cr": 0.125,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Frog",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "giant_frog_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 18,
+    "init": 1,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bronze Dragon Wyrmling",
     "challenge_rating": "2",
     "type": "Dragon",
     "slug": "bronze_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 39,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bat",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "bat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 1,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gibbering Mouther",
     "challenge_rating": "2",
     "type": "Aberration",
     "slug": "gibbering_mouther_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 9,
+    "hp": 52,
+    "init": -1,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Priest Acolyte",
     "challenge_rating": 0.25,
     "type": "Humanoid",
     "slug": "priest_acolyte_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 11,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Hyena",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "giant_hyena_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 45,
+    "init": 2,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Gladiator",
     "challenge_rating": "5",
     "type": "Humanoid",
     "slug": "gladiator_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 112,
+    "init": 5,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Pegasus",
     "challenge_rating": "2",
     "type": "Celestial",
     "slug": "pegasus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 59,
+    "init": 2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Scout",
     "challenge_rating": 0.5,
     "type": "Humanoid",
     "slug": "scout_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 16,
+    "init": 2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Red Dragon",
     "challenge_rating": "17",
     "type": "Dragon",
     "slug": "adult_red_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 256,
+    "init": 12,
+    "cr": 17.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Spy",
     "challenge_rating": "1",
     "type": "Humanoid",
     "slug": "spy_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 27,
+    "init": 4,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Deva",
     "challenge_rating": "10",
     "type": "Celestial",
     "slug": "deva_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 229,
+    "init": 4,
+    "cr": 10.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Copper Dragon Wyrmling",
     "challenge_rating": "1",
     "type": "Dragon",
     "slug": "copper_dragon_wyrmling_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 22,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Werewolf",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "werewolf_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 71,
+    "init": 4,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hippopotamus",
     "challenge_rating": "4",
     "type": "Beast",
     "slug": "hippopotamus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 82,
+    "init": -2,
+    "cr": 4.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Darkmantle",
     "challenge_rating": 0.5,
     "type": "Aberration",
     "slug": "darkmantle_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 22,
+    "init": 3,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Otyugh",
     "challenge_rating": "5",
     "type": "Aberration",
     "slug": "otyugh_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 104,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Mage",
     "challenge_rating": "6",
     "type": "Humanoid",
     "slug": "mage_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 81,
+    "init": 2,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Young White Dragon",
     "challenge_rating": "6",
     "type": "Dragon",
     "slug": "young_white_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 123,
+    "init": 3,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Rakshasa",
     "challenge_rating": "13",
     "type": "Fiend",
     "slug": "rakshasa_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 221,
+    "init": 8,
+    "cr": 13.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Pirate Captain",
     "challenge_rating": "6",
     "type": "Humanoid",
     "slug": "pirate_captain_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 84,
+    "init": 7,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Will-o'-Wisp",
     "challenge_rating": "2",
     "type": "Undead",
     "slug": "willowisp_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 27,
+    "init": 9,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Quasit",
     "challenge_rating": "1",
     "type": "Fiend",
     "slug": "quasit_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 25,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Cat",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "cat_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 2,
+    "init": 2,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Unicorn",
     "challenge_rating": "5",
     "type": "Celestial",
     "slug": "unicorn_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 97,
+    "init": 8,
+    "cr": 5.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Shrieker Fungus",
     "challenge_rating": "0",
     "type": "Plant",
     "slug": "shrieker_fungus_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 5,
+    "hp": 13,
+    "init": -5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Medusa",
     "challenge_rating": "6",
     "type": "Monstrosity",
     "slug": "medusa_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 127,
+    "init": 6,
+    "cr": 6.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Wasp",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "giant_wasp_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 22,
+    "init": 2,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Giant Spider",
     "challenge_rating": "1",
     "type": "Beast",
     "slug": "giant_spider_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 26,
+    "init": 3,
+    "cr": 1.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Skeleton",
     "challenge_rating": 0.25,
     "type": "Undead",
     "slug": "skeleton_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 13,
+    "init": 3,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Red Dragon",
     "challenge_rating": "24",
     "type": "Dragon",
     "slug": "ancient_red_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 22,
+    "hp": 507,
+    "init": 14,
+    "cr": 24.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Manticore",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "manticore_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 68,
+    "init": 3,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Crocodile",
     "challenge_rating": 0.5,
     "type": "Beast",
     "slug": "crocodile_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 12,
+    "hp": 13,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ancient Black Dragon",
     "challenge_rating": "21",
     "type": "Dragon",
     "slug": "ancient_black_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 22,
+    "hp": 367,
+    "init": 16,
+    "cr": 21.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Roc",
     "challenge_rating": "11",
     "type": "Monstrosity",
     "slug": "roc_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 248,
+    "init": 8,
+    "cr": 11.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Bandit Captain",
     "challenge_rating": "2",
     "type": "Humanoid",
     "slug": "bandit_captain_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 15,
+    "hp": 52,
+    "init": 3,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Minotaur of Baphomet",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "minotaur_of_baphomet_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 85,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hobgoblin Warrior",
     "challenge_rating": 0.5,
     "type": "Fey",
     "slug": "hobgoblin_warrior_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 11,
+    "init": 3,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Doppelganger",
     "challenge_rating": "3",
     "type": "Monstrosity",
     "slug": "doppelganger_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 52,
+    "init": 4,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Cloud Giant",
     "challenge_rating": "9",
     "type": "Giant",
     "slug": "cloud_giant_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 14,
+    "hp": 200,
+    "init": 4,
+    "cr": 9.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Owl",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "owl_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 1,
+    "init": 1,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Blue Dragon",
     "challenge_rating": "16",
     "type": "Dragon",
     "slug": "adult_blue_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 212,
+    "init": 10,
+    "cr": 16.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ice Mephit",
     "challenge_rating": 0.5,
     "type": "Elemental",
     "slug": "ice_mephit_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 11,
+    "hp": 21,
+    "init": 1,
+    "cr": 0.5,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Hawk",
     "challenge_rating": "0",
     "type": "Beast",
     "slug": "hawk_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 1,
+    "init": 3,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Balor",
     "challenge_rating": "19",
     "type": "Fiend",
     "slug": "balor_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 19,
+    "hp": 287,
+    "init": 14,
+    "cr": 19.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Adult Brass Dragon",
     "challenge_rating": "13",
     "type": "Dragon",
     "slug": "adult_brass_dragon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 18,
+    "hp": 172,
+    "init": 10,
+    "cr": 13.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Assassin",
     "challenge_rating": "8",
     "type": "Humanoid",
     "slug": "assassin_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 16,
+    "hp": 97,
+    "init": 10,
+    "cr": 8.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Warrior Veteran",
     "challenge_rating": "3",
     "type": "Humanoid",
     "slug": "warrior_veteran_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 17,
+    "hp": 65,
+    "init": 3,
+    "cr": 3.0,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Pteranodon",
     "challenge_rating": 0.25,
     "type": "Beast",
     "slug": "pteranodon_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 13,
+    "hp": 13,
+    "init": 2,
+    "cr": 0.25,
+    "source": "5.2 SRD (2025 MM)"
   },
   {
     "name": "Ogre Zombie",
     "challenge_rating": "2",
     "type": "Undead",
     "slug": "ogre_zombie_mm_2024",
-    "document__title": "5.2 SRD (2025 MM)"
+    "document__title": "5.2 SRD (2025 MM)",
+    "ac": 8,
+    "hp": 85,
+    "init": -2,
+    "cr": 2.0,
+    "source": "5.2 SRD (2025 MM)"
   }
 ]
