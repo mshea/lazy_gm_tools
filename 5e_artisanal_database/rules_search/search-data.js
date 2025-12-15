@@ -1,11 +1,3 @@
-/*
-This code is released under a CC0 1.0 Universal license.
-https://creativecommons.org/publicdomain/zero/1.0/
-
-You can copy, modify, and distribute this tool, even for commercial purposes,
-all without asking permission.
-*/
-
 // Auto-generated search data for 5.2 SRD Rules Search
 // Generated at: 2025-12-13T22:44:41.023Z
 // Total documents: 1227
